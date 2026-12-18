@@ -1,0 +1,6 @@
+{
+  "name": "The 12 Trials",
+  "description": "A 2D adventure platformer featuring 12 progressively challenging trials, local player profiles, dual currency economy, shop upgrades, daily rewards, and optional Google Contacts friend challenges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
